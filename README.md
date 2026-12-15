@@ -1,2 +1,2 @@
 # weevil-soldering
-My soldering project from a learn to solder kit. Video of project below, link to kit in README.
+Link: https://www.amazon.com/DIKAVS-Learn-Solder-Kits-Weevil-Black/dp/B0B4CB5MQL/ref=sr_1_5?crid=APX9EQORWGRD&dib=eyJ2IjoiMSJ9.8yGiqCGELSzDaVc2Q0-dLNW492UOuBLV-Pmg3Xdr9LlETxQCwoiWV2sFOLWFNwwq1Ivj8Dt0GouuIhQnpEuxC1m3MUzfRyZie4I7z9ksjaO6FC8pUVNFAXTBqpm5dAMJDpSwrQtRaH1D233lBBuRTTNQlM_YpAphwHrQhtmHiC0TFvAvtiMO86PTlgOe69ZDJR2_9v9_znosqH8WKvK2wyZGOEtolXgo-09EZd1eVNKQUVUEuOkGsemXo_OqGUlHlGS97df4wn3HOe7CUanRjj5FW0U3cIrHJ7CyofOuszw.kNsd-6R98Ump9McBlgDht8d8S3JpE0bpcCDik93cbtk&dib_tag=se&keywords=bug%2Bsolder%2Bkit&qid=1797354774&sprefix=bug%2Bsolder%2Caps%2C328&sr=8-5&th=1
